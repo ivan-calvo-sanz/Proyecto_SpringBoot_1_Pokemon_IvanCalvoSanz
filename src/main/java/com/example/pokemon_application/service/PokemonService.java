@@ -3,9 +3,12 @@ package com.example.pokemon_application.service;
 import java.util.List;
 import java.util.Optional;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
 import com.example.pokemon_application.entity.Pokemon;
 import com.example.pokemon_application.repository.PokemonRepository;
 
+@Service
 public class PokemonService {
 
     @Autowired // Inyeccion de dependencia del repositorio PokemonRepository
